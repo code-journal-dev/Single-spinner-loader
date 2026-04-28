@@ -1,14 +1,28 @@
-# Single-spinner-loader
-Single Spinner Loader
+# Single Spinner Loader
 
-This is a simple CSS spinner animation project.
+A simple animated loading spinner built using HTML and CSS.  
+This project demonstrates basic CSS animations and UI loading effects used in modern web applications.
 
-Features
+---
 
-- Centered layout using Flexbox
-- Smooth rotation animation using CSS
-- Built using HTML and CSS
+## 🌐 Live Demo
+👉 https://single-spinner-loader.netlify.app/
 
-Author
+---
 
-Rajalakshmi
+## ✨ Features
+- Smooth rotating spinner animation
+- Clean and minimal UI
+- Fully responsive design
+- Lightweight (no JavaScript needed)
+
+---
+
+## 🛠️ Tech Stack
+- HTML
+- CSS (Keyframe Animations)
+
+---
+
+## 👨‍💻 Author
+Made by Me 🚀 while learning frontend development
